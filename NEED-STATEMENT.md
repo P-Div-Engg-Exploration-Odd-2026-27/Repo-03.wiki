@@ -1,2 +1,0 @@
-# # ## ### A toy manufaclurer requires a compact interactive desktop oy thal
-combines mechanical movement with simple user interaction, 2s conventional desk toys may provide limited engagement and repetitive entertainment. The proposed product should create interesting and repeatable motion pattems tlrough an engaging interactive experience while remaining safe, compact, visually appealing, and suitable for desks, study spaces, offices, and educational environments.
